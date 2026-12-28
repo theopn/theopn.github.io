@@ -6,3 +6,8 @@ title = "Theo's ʕ•ᴥ•ʔ Park"
 
 [params]
   footer = "© {Year} Theo P."
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
