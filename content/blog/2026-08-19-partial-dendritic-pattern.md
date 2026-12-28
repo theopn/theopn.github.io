@@ -8,14 +8,14 @@ tags = ["NixOS", "Nix", "Linux"]
 > See my [Nix Config](https://github.com/theopn/nix-conf) repository for more details.
 
 I migrated to [NixOS](https://nixos.org/) (and [nix-darwin](https://github.com/nix-darwin/nix-darwin)) about 6 months ago, and it quickly became *the* operating system for me.
-Even before discovering Nix, I meticulously organized my Dotfiles and did regular system cleanups, operating on the philosophy: "if it's not in my dotfiles repo, it doesn't exist on my system."
+Even before discovering Nix, I was obsessively organizing my Dotfiles and did regular system cleanups telling myself that: "if it's not in my dotfiles repo, it doesn't exist on my system."
 
 Looking back, I wonder why it took me so long to adopt NixOS.
 It achieves exactly what I want, which is a system entirely defined by configuration files I control.
 
 ![NixOS + Niri Screenshot](https://raw.githubusercontent.com/theopn/haunted-tiles/refs/heads/main/assets/niri-sc.png)
 
-While I spent a considerable amount of time learning the ropes of Nix and NixOS, I'll save the dive into why I love it (as well as its flaws, including why I might eventually drop nix-darwin or home-manager) for another time.
+While I spent a considerable amount of time learning Nix and NixOS, I'll save the long bar talk about why I love it so much (as well as its flaws, including why I might eventually drop nix-darwin or home-manager) for another time.
 
 Instead, this post is dedicated to showcasing the new organization scheme I "developed" for my Nix configuration.
 
@@ -166,7 +166,7 @@ The exact same idea applies to home-manager; I would make a new file and import 
 
 Frankly, I like this pattern.
 I recommend it to anyone who wants to avoid unnecessary complications in their config.
-However, it suffers from one fatal flaw: scattered configuration.
+However, it has one major flaw: scattered configuration.
 
 ### Problem with the Previous Pattern
 
@@ -193,7 +193,7 @@ I can just make `swaylock.nix` with the following config and add it to `home.nix
 }
 ```
 
-Nope! You also need to register Swaylock with PAM, which has to happen at the NixOS system level. (Swaylock also has annoying behavior when used with fprintd, so a manual override in the PAM configuration is required).
+Nope! You also need to register Swaylock with PAM, which has to happen at the NixOS system level. (Swaylock also has annoying behavior when used with fprintd, so I would like to manually override some PAM configuration).
 
 
 `/hosts/wittgenstein/swaylock.nix`
