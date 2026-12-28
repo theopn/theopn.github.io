@@ -11,3 +11,8 @@ title = "Theo's ʕ•ᴥ•ʔ Park"
   name = "Home"
   pageRef = "/"
   weight = 1
+
+[markup.highlight]
+  noClasses = false             # colors come from a CSS file, not inline styles
+  lineNos = true
+  lineNumbersInTable = false    # keeps line numbers inline with the code
