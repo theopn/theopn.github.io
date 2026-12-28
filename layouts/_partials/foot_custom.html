@@ -30,3 +30,7 @@
     document.querySelector(".menu").append(item);
   })();
 </script>
+
+{{ with .GetTerms "tags" }}
+<p>{{ range . }}<a href="{{ .RelPermalink }}">#{{ lower .LinkTitle }}</a> {{ end }}</p>
+{{ end }}
