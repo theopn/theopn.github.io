@@ -1,10 +1,12 @@
-@media (prefers-color-scheme: dark) {
-  body { background: #0d1117; color: #e6edf3; }
-  a { color: #6cb6ff; }
-  a:visited { color: #c297ff; }
-  .article-meta, .menu a, thead, tfoot, tr:nth-child(even) { background: #21262d; }
-  code, blockquote { background: #161b22; }
-  pre { border-color: #30363d; box-shadow: none; }
-  pre code { background: none; }
-  hr, blockquote, table, table thead th { border-color: #30363d; }
-}
+html[data-theme="light"] { --bg: #fbf1c7; --bg-soft: #ebdbb2; --fg: #3c3836; --border: #d5c4a1; --link: #076678; --visited: #8f3f71; }
+html[data-theme="dark"]  { --bg: #282828; --bg-soft: #3c3836; --fg: #ebdbb2; --border: #504945; --link: #83a598; --visited: #d3869b; color-scheme: dark; }
+
+body { background: var(--bg); color: var(--fg); }
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+.theme-toggle { font: inherit; color: inherit; border: 0; padding: 5px; border-radius: 5px; cursor: pointer; }
+.article-meta, .menu a, .theme-toggle, code, blockquote, thead, tfoot, tr:nth-child(even) { background: var(--bg-soft); }
+.menu a, .menu a:visited { color: var(--fg); }
+pre { border-color: var(--border); box-shadow: none; }
+pre code { background: none; }
+hr, blockquote, table, table thead th { border-color: var(--border); }
