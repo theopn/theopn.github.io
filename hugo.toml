@@ -5,7 +5,7 @@ locale = "en-US"
 title = "Theo's ʕ•ᴥ•ʔ Park"
 
 [params]
-  footer = "© {Year} Theo P., Powered with hugo-xmin and some sketchy custom code"
+  footer = "© {Year} Theo P. | Powered by hugo-xmin and some sketchy custom code | Font: Atkinson Hyperlegible by the Braille Institute"
 
 [[menus.main]]
   name = "Home"
