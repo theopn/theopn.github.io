@@ -1,0 +1,10 @@
+@media (prefers-color-scheme: dark) {
+  body { background: #0d1117; color: #e6edf3; }
+  a { color: #6cb6ff; }
+  a:visited { color: #c297ff; }
+  .article-meta, .menu a, thead, tfoot, tr:nth-child(even) { background: #21262d; }
+  code, blockquote { background: #161b22; }
+  pre { border-color: #30363d; box-shadow: none; }
+  pre code { background: none; }
+  hr, blockquote, table, table thead th { border-color: #30363d; }
+}
