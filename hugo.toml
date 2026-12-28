@@ -1,6 +1,6 @@
 # Basic config
 baseURL = "/"
-theme = "hugo-bearcub"
+theme = "hugo-xmin"
 copyright = "Copyright © 2026, Theo P."
 defaultContentLanguage = "en"
 
