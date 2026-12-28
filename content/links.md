@@ -4,7 +4,8 @@ menu: "main"
 weight: 4
 ---
 
-- [GitHub](https://github.com/theopn)
-- [Startpage](https://theopark.me/startpage)
+- [Blog Tags](/tags)
+- [My GitHub](https://github.com/theopn)
+- [My Startpage](https://theopark.me/startpage)
     - [Startpage Repository](https://github.com/theopn/startpage)
 
