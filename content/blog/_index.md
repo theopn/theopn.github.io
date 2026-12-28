@@ -1,5 +1,5 @@
 ---
 title: "Blog"
 menu: "main"
-weight: 4
+weight: 3
 ---
