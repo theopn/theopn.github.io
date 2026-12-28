@@ -1,5 +1,5 @@
 ---
-title: "More About Theo"
+title: "More About Me"
 menu: "main"
 weight: 2
 ---
